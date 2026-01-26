@@ -1,4 +1,4 @@
-# Magic-8_Ball
+# Magic 8 Ball
 
 ## Repository guide
 
