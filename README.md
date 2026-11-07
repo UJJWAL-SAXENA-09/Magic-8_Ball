@@ -7,4 +7,4 @@
 - Main interface: [Main.storyboard](MagicEightBall/MagicEightBall/Base.lproj/Main.storyboard).
 - Application lifecycle: [AppDelegate.swift](MagicEightBall/MagicEightBall/AppDelegate.swift) and [SceneDelegate.swift](MagicEightBall/MagicEightBall/SceneDelegate.swift).
 - Image and color assets: [Assets.xcassets](MagicEightBall/MagicEightBall/Assets.xcassets/).
-- The separate [icon](icon/) directory contains reference images.
+- Reference images are in the separate [icon](icon/) directory.
